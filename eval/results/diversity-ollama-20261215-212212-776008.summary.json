@@ -1,0 +1,137 @@
+{
+ "kind": "diversity",
+ "provider": "ollama",
+ "generator_model": "ollama:qwen2.5:3b",
+ "analyzer_model": "ollama:llama3.2:3b",
+ "prompt_version": "forge-6",
+ "analyzer_prompt_version": "analyzer-standin-2",
+ "seed": 1000,
+ "n": 2,
+ "date": "2026-12-15T21:22:12",
+ "baseline_prompt_version": "baseline-1",
+ "n_completed": 4,
+ "n_failed": 0,
+ "n_skipped_budget": 0,
+ "budget_stopped": false,
+ "total_usd": 0.0,
+ "errors": [],
+ "n_rows_with_substituted_model": 0,
+ "forge": {
+  "n": 2,
+  "distinct_1": 0.4007,
+  "distinct_2": 0.7856,
+  "mean_pairwise_distance": 0.8177,
+  "mean_words_per_outline": 279.0
+ },
+ "baseline": {
+  "n": 2,
+  "distinct_1": 0.3562,
+  "distinct_2": 0.7677,
+  "mean_pairwise_distance": 0.8073,
+  "mean_words_per_outline": 450.0
+ },
+ "spec": {
+  "premise": "",
+  "cast": [
+   {
+    "id": "c1",
+    "name": "Vafi Konashol",
+    "archetype": "hero",
+    "function": "hero",
+    "desire": "",
+    "wound": "",
+    "persona": "",
+    "shadow_trait": "",
+    "contradiction": "",
+    "relationships": []
+   },
+   {
+    "id": "c2",
+    "name": "Thouzoun Drimo",
+    "archetype": "maiden",
+    "function": "sought_for_person",
+    "desire": "",
+    "wound": "",
+    "persona": "",
+    "shadow_trait": "",
+    "contradiction": "",
+    "relationships": []
+   },
+   {
+    "id": "c3",
+    "name": "Reba Rodremus",
+    "archetype": "animus",
+    "function": "helper",
+    "desire": "",
+    "wound": "",
+    "persona": "",
+    "shadow_trait": "",
+    "contradiction": "",
+    "relationships": []
+   },
+   {
+    "id": "c4",
+    "name": "Tusher",
+    "archetype": "shadow",
+    "function": "false_hero",
+    "desire": "",
+    "wound": "",
+    "persona": "",
+    "shadow_trait": "",
+    "contradiction": "",
+    "relationships": []
+   }
+  ],
+  "arc": {
+   "hero_id": "c1",
+   "encounters": [
+    {
+     "order": 1,
+     "archetype": "maiden",
+     "character_id": "c2",
+     "intended_reaction": "flees",
+     "phase": null
+    },
+    {
+     "order": 2,
+     "archetype": "animus",
+     "character_id": "c3",
+     "intended_reaction": "projects",
+     "phase": null
+    },
+    {
+     "order": 3,
+     "archetype": "shadow",
+     "character_id": "c4",
+     "intended_reaction": "projects",
+     "phase": null
+    },
+    {
+     "order": 4,
+     "archetype": "shadow",
+     "character_id": "c4",
+     "intended_reaction": "confronts",
+     "phase": null
+    },
+    {
+     "order": 5,
+     "archetype": "maiden",
+     "character_id": "c2",
+     "intended_reaction": "integrates",
+     "phase": null
+    },
+    {
+     "order": 6,
+     "archetype": "maiden",
+     "character_id": "c2",
+     "intended_reaction": "integrates",
+     "phase": null
+    }
+   ],
+   "skeleton": "free"
+  },
+  "inspiration": []
+ },
+ "embedding": "TF-IDF word+bigram stand-in (forge.originality.vectorize), NOT a neural embedding",
+ "note": "Forge side = generate() drafts (no check/revise). distinct-n falls as text gets longer, so compare it alongside mean_words_per_outline."
+}

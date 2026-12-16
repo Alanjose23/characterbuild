@@ -1,0 +1,48 @@
+{
+ "kind": "fidelity",
+ "provider": "ollama",
+ "generator_model": "ollama:qwen2.5:3b",
+ "analyzer_model": "ollama:llama3.2:3b",
+ "prompt_version": "forge-3",
+ "analyzer_prompt_version": "analyzer-standin-2",
+ "seed": 1,
+ "n": 3,
+ "date": "2026-12-15T12:55:56",
+ "n_completed": 3,
+ "n_failed": 0,
+ "n_skipped_budget": 0,
+ "budget_stopped": false,
+ "total_usd": 0.0,
+ "errors": [],
+ "before": {
+  "archetype": 0.4286,
+  "reaction": 0.2083,
+  "overall": 0.3185,
+  "label_leaks": 3.67,
+  "dropped_evidence": 5.67
+ },
+ "after": {
+  "archetype": 0.4841,
+  "reaction": 0.25,
+  "overall": 0.3671,
+  "label_leaks": 3.67,
+  "dropped_evidence": 8.0
+ },
+ "mean_revision_rounds": 2.0,
+ "cost_usd_per_outline": {
+  "mean": 0.0,
+  "median": 0.0
+ },
+ "seconds_per_outline": {
+  "mean": 994.507,
+  "median": 1103.148
+ },
+ "originality": {
+  "n_flagged": 0,
+  "flag_rate": 0.0,
+  "n_flags": 0,
+  "famous_names_loaded": 320,
+  "reference_summaries_loaded": true
+ },
+ "note": "after = the best of the first draft and up to 2 revision rounds (pipeline.revise keeps the best), so after >= before by construction; cost and seconds cover generation, checking and revision."
+}

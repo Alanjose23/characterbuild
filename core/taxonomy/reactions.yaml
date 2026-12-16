@@ -1,0 +1,26 @@
+# STAND-IN, PROVISIONAL. How the hero responds to an archetypal encounter.
+# Replace with the Story Lens reaction vocabulary when it exists (DECISIONS.md D-003).
+- id: projects
+  label: Projects
+  summary: Sees their own hidden trait in the other and blames or idolizes them for it.
+- id: identifies
+  label: Identifies
+  summary: Becomes swallowed by the other's role and loses their own sense of self.
+- id: denies
+  label: Denies
+  summary: Refuses to admit the encounter matters or that the trait is theirs.
+- id: resists
+  label: Resists
+  summary: Fights against what the archetype asks of them.
+- id: flees
+  label: Flees
+  summary: Runs away from the encounter rather than face it.
+- id: confronts
+  label: Confronts
+  summary: Faces the archetype directly, at a cost.
+- id: accepts
+  label: Accepts
+  summary: Takes in the gift, advice or truth the archetype offers.
+- id: integrates
+  label: Integrates
+  summary: Makes the archetype's quality part of themselves and is changed for good.

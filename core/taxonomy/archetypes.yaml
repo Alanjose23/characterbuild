@@ -1,0 +1,44 @@
+# STAND-IN for the Story Lens taxonomy (see core/README.md). Replace with the real file.
+# Jung's archetypal figures used as character cards. Persona is not a card: every
+# character has a persona field instead. Emblems are placeholder glyphs until the
+# shared theme's SVG emblems exist.
+- id: hero
+  label: Hero
+  emblem: "⚔"
+  summary: Leaves the familiar world, faces the unknown, and comes back changed.
+- id: shadow
+  label: Shadow
+  emblem: "◐"
+  summary: The side of a person they refuse to see, often met as an enemy or rival.
+- id: anima
+  label: Anima
+  emblem: "☾"
+  summary: An inner feminine figure who draws a person toward feeling, longing and soul.
+- id: animus
+  label: Animus
+  emblem: "☀"
+  summary: An inner masculine figure who pushes a person toward will, words and judgment.
+- id: wise_old_man
+  label: Wise Old Man
+  emblem: "✶"
+  summary: A guide who offers insight or a test just when the hero is lost.
+- id: great_mother
+  label: Great Mother
+  emblem: "❀"
+  summary: A figure who nurtures and protects, and who can also smother or devour.
+- id: trickster
+  label: Trickster
+  emblem: "✺"
+  summary: A rule-breaker who causes chaos, mocks pride, and opens unexpected doors.
+- id: child
+  label: Divine Child
+  emblem: "☆"
+  summary: New life and future promise, small and threatened but full of potential.
+- id: maiden
+  label: Maiden
+  emblem: "⚘"
+  summary: Innocence and the start of change; often the one who is taken or must transform.
+- id: self
+  label: Self
+  emblem: "◎"
+  summary: Wholeness; the figure or image of the complete person the hero grows toward.

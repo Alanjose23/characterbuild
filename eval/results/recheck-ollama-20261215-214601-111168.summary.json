@@ -1,0 +1,34 @@
+{
+ "kind": "recheck",
+ "provider": "ollama",
+ "generator_model": "ollama:qwen2.5:3b",
+ "analyzer_model": "ollama:llama3.2:3b",
+ "prompt_version": "forge-6",
+ "analyzer_prompt_version": "analyzer-standin-2",
+ "seed": null,
+ "n": 3,
+ "date": "2026-12-15T21:46:01",
+ "n_completed": 3,
+ "n_failed": 0,
+ "n_skipped_budget": 0,
+ "budget_stopped": false,
+ "total_usd": 0.0,
+ "errors": [],
+ "n_rows_with_substituted_model": 0,
+ "source": "eval/results/fidelity-ollama-20261215-204750-637742.jsonl",
+ "saved": {
+  "archetype": 0.4841,
+  "reaction": 0.3333,
+  "overall": 0.4087,
+  "label_leaks": 0.67,
+  "dropped_evidence": 2.0
+ },
+ "now": {
+  "archetype": 0.3254,
+  "reaction": 0.125,
+  "overall": 0.2252,
+  "label_leaks": 0.67,
+  "dropped_evidence": 4.67
+ },
+ "note": "same outlines, scored by the analyzer saved in the source run vs. the current one"
+}

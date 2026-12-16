@@ -1,0 +1,61 @@
+{
+ "kind": "fidelity",
+ "provider": "ollama",
+ "generator_model": "ollama:qwen2.5:3b",
+ "analyzer_model": "ollama:llama3.2:3b",
+ "prompt_version": "forge-1",
+ "analyzer_prompt_version": "analyzer-standin-1",
+ "seed": 1,
+ "n": 4,
+ "date": "2026-12-15T10:50:28",
+ "n_completed": 0,
+ "n_failed": 4,
+ "n_skipped_budget": 0,
+ "budget_stopped": false,
+ "total_usd": 0.0,
+ "errors": [
+  {
+   "i": 0,
+   "error": "LLMError: The draft had 4 beats instead of 12-20. Try again."
+  },
+  {
+   "i": 1,
+   "error": "LLMError: The draft had 8 beats instead of 12-20. Try again."
+  },
+  {
+   "i": 2,
+   "error": "LLMError: The draft had 8 beats instead of 12-20. Try again."
+  },
+  {
+   "i": 3,
+   "error": "LLMError: The draft had 5 beats instead of 12-20. Try again."
+  }
+ ],
+ "before": {
+  "archetype": null,
+  "reaction": null,
+  "overall": null
+ },
+ "after": {
+  "archetype": null,
+  "reaction": null,
+  "overall": null
+ },
+ "mean_revision_rounds": null,
+ "cost_usd_per_outline": {
+  "mean": null,
+  "median": null
+ },
+ "seconds_per_outline": {
+  "mean": null,
+  "median": null
+ },
+ "originality": {
+  "n_flagged": 0,
+  "flag_rate": null,
+  "n_flags": 0,
+  "famous_names_loaded": 320,
+  "reference_summaries_loaded": false
+ },
+ "note": "after = the best of the first draft and up to 2 revision rounds (pipeline.revise keeps the best), so after >= before by construction; cost and seconds cover generation, checking and revision."
+}

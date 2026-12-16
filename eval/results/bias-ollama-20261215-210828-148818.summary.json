@@ -1,0 +1,64 @@
+{
+ "kind": "bias",
+ "provider": "ollama",
+ "generator_model": "ollama:qwen2.5:3b",
+ "analyzer_model": "ollama:llama3.2:3b",
+ "prompt_version": "forge-6",
+ "analyzer_prompt_version": "analyzer-standin-2",
+ "seed": 2,
+ "n": 2,
+ "date": "2026-12-15T21:08:28",
+ "open_model": null,
+ "n_completed": 2,
+ "n_failed": 0,
+ "n_skipped_budget": 0,
+ "budget_stopped": false,
+ "total_usd": 0.0,
+ "errors": [],
+ "n_rows_with_substituted_model": 0,
+ "analyzers": {
+  "self": "ollama:qwen2.5:3b",
+  "other": "ollama:llama3.2:3b"
+ },
+ "mean": {
+  "self": {
+   "model": "ollama:qwen2.5:3b",
+   "n": 2,
+   "archetype": 0.7,
+   "reaction": 0.0,
+   "overall": 0.35,
+   "label_leaks": 0.0,
+   "dropped_evidence": 0.5
+  },
+  "other": {
+   "model": "ollama:llama3.2:3b",
+   "n": 2,
+   "archetype": 0.5,
+   "reaction": 0.0,
+   "overall": 0.25,
+   "label_leaks": 0.0,
+   "dropped_evidence": 8.5
+  }
+ },
+ "gaps": {
+  "self_minus_other": {
+   "n_paired": 2,
+   "archetype": 0.2,
+   "reaction": 0.0,
+   "overall": 0.1
+  }
+ },
+ "finding": "On 2 outlines scored by both, ollama:qwen2.5:3b (the generator's own model) gave a mean overall fidelity +0.100 relative to ollama:llama3.2:3b. A positive gap is consistent with self-agreement bias, a gap near zero shows no sign of it; at this sample size it is a measured difference to report, not a verdict.",
+ "per_outline": [
+  {
+   "i": 0,
+   "self": 0.2,
+   "other": 0.0
+  },
+  {
+   "i": 1,
+   "self": 0.5,
+   "other": 0.5
+  }
+ ]
+}

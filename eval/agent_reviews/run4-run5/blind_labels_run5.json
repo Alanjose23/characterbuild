@@ -1,0 +1,22 @@
+{
+ "_note": "Agent blind labels from outline_text only, written before viewing any plan/spec. Agent judgment, not the author's hand labels.",
+ "0": {"hero": "Peshith",
+  "characters": {"Peshith":"hero","Thunu Babaidras":"wise_old_man","Bonishon":"anima","Thube":"maiden","Soubren Rushovu":"shadow","Zailadroul":"child"},
+  "encounters": [[2,"Thunu Babaidras","none"],[3,"Thube","denies"],[4,"Thube","none"],[5,"Zailadroul","projects"],[6,"Zailadroul","none"],
+   [7,"Zailadroul","projects"],[8,"Zailadroul","identifies"],[9,"Zailadroul","identifies"],[10,"Bonishon","accepts"],[11,"Zailadroul","integrates"],
+   [12,"Soubren Rushovu","confronts"],[13,"Bonishon","accepts"],[14,"Bonishon","accepts"],[15,"Zailadroul","integrates"],[16,"Bonishon","integrates"],
+   [17,"Soubren Rushovu","confronts"],[18,"Zailadroul","integrates"],[19,"Zailadroul","confronts"]],
+  "doubts": "Thube maiden vs child; Soubren shadow (rival) - text reads as false-hero plot role; beat 13 accepts vs integrates; beat 19 weak confronts"},
+ "1": {"hero": "Modros",
+  "characters": {"Modros":"hero","Brome Tudrobreth":"trickster","Bodrutrath Nailo":"great_mother","Febi Nugular":"child","Polair":"wise_old_man","Sishebus Zopepoun":"wise_old_man","Beka":"shadow"},
+  "encounters": [[2,"Beka","resists"],[3,"Beka","projects"],[4,"Febi Nugular","none"],[5,"Febi Nugular","projects"],[6,"Bodrutrath Nailo","none"],
+   [7,"Bodrutrath Nailo","resists"],[8,"Bodrutrath Nailo","resists"],[9,"Bodrutrath Nailo","resists"],[10,"Brome Tudrobreth","confronts"],[11,"Beka","none"],
+   [12,"Brome Tudrobreth","confronts"],[13,"Febi Nugular","none"],[14,"Febi Nugular","integrates"],[15,"Beka","none"],[16,"Brome Tudrobreth","accepts"],
+   [17,"Beka","none"],[18,"Brome Tudrobreth","accepts"],[19,"Beka","none"],[20,"Brome Tudrobreth","accepts"]],
+  "doubts": "Polair and Sishebus both read as mentors and never appear in a beat; Bodrutrath great_mother vs shadow; Beka shadow vs animus; Febi child vs maiden"},
+ "2": {"hero": "Lekruka Krilou",
+  "characters": {"Lekruka Krilou":"hero","Gaivubri":"wise_old_man","Bimakril Mugedrath":"shadow","Deki":"great_mother","Subrutal":"trickster","Troushi Defekil":"child"},
+  "encounters": [[2,"Deki","none"],[3,"Deki","flees"],[4,"Troushi Defekil","none"],[5,"Troushi Defekil","resists"],[6,"Troushi Defekil","identifies"],
+   [7,"Gaivubri","none"],[8,"Troushi Defekil","confronts"],[9,"Bimakril Mugedrath","confronts"],[10,"Gaivubri","confronts"],[11,"Subrutal","none"],[12,"Subrutal","accepts"]],
+  "doubts": "Bimakril shadow vs trickster; Deki great_mother vs animus/anima ('inner masculine and feminine'); beat 8 also shows identifies; beat 9 only 'decides to face'"}
+}

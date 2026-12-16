@@ -1,0 +1,12 @@
+{
+  "threshold": 0.0743,
+  "calibrated": true,
+  "n_near_copies": 20,
+  "n_originals": 20,
+  "precision": 1.0,
+  "recall": 1.0,
+  "calibrated_on": "2026-12-15",
+  "provenance": "written by an AI agent (claude-opus-5-5) on 2026-12-15 from memory, not from the cached summaries; see forge/data/calibration/FINDINGS.md",
+  "reviewed_by_human": false,
+  "input_sha256": "7ed66f689ca6dfac3b4b39dc34b0ce894127b54bafaa229cbcbb77410a05b307"
+}

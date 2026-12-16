@@ -1,0 +1,326 @@
+# Famous fictional characters, one per line (literature, film, TV, comics, games, children's books).
+# Used by the originality check: a cast member whose name exactly matches one of these
+# (case-insensitive) is flagged as a name collision, so the writer can rename them.
+# Only fictional characters; no real people. Folktale and mythological figures (Cinderella,
+# Robin Hood, Merlin, Thor...) are left out on purpose: they belong to shared tradition.
+# Lines starting with # are comments.
+Sherlock Holmes
+John Watson
+James Moriarty
+Irene Adler
+Mycroft Holmes
+Hercule Poirot
+Jane Marple
+Elizabeth Bennet
+Fitzwilliam Darcy
+Emma Woodhouse
+Anne Elliot
+Jane Eyre
+Edward Rochester
+Heathcliff
+Catherine Earnshaw
+Ebenezer Scrooge
+Tiny Tim
+Oliver Twist
+Fagin
+David Copperfield
+Miss Havisham
+Jay Gatsby
+Daisy Buchanan
+Holden Caulfield
+Atticus Finch
+Scout Finch
+Boo Radley
+Huckleberry Finn
+Tom Sawyer
+Captain Ahab
+Hester Prynne
+Rip Van Winkle
+Ichabod Crane
+Victor Frankenstein
+Dracula
+Count Dracula
+Dorian Gray
+Henry Jekyll
+Edward Hyde
+Long John Silver
+Robinson Crusoe
+Don Quixote
+Sancho Panza
+Hamlet
+Othello
+Iago
+King Lear
+Shylock
+Romeo Montague
+Juliet Capulet
+Anna Karenina
+Rodion Raskolnikov
+Emma Bovary
+Jean Valjean
+Javert
+Cosette
+Quasimodo
+Edmond Dantès
+D'Artagnan
+Phileas Fogg
+Captain Nemo
+Gregor Samsa
+Holly Golightly
+Jo March
+Scarlett O'Hara
+Rhett Butler
+Willy Loman
+Blanche DuBois
+Billy Pilgrim
+Nurse Ratched
+Winston Smith
+Offred
+Bertie Wooster
+Jeeves
+Perry Mason
+Philip Marlowe
+Sam Spade
+Jessica Fletcher
+Columbo
+George Smiley
+James Bond
+Jason Bourne
+Jack Reacher
+Robert Langdon
+Lisbeth Salander
+Hannibal Lecter
+Clarice Starling
+Tom Ripley
+Patrick Bateman
+Tyler Durden
+Bridget Jones
+Pennywise
+Carrie White
+Jack Torrance
+Tarzan
+Mowgli
+Baloo
+Bagheera
+Shere Khan
+Pinocchio
+Peter Pan
+Captain Hook
+Tinker Bell
+Wendy Darling
+Dorothy Gale
+Mary Poppins
+Winnie-the-Pooh
+Paddington Bear
+Peter Rabbit
+Anne Shirley
+Pippi Longstocking
+Willy Wonka
+Charlie Bucket
+Matilda Wormwood
+Nancy Drew
+Stuart Little
+Curious George
+Grinch
+Thomas the Tank Engine
+Peppa Pig
+Frodo Baggins
+Bilbo Baggins
+Samwise Gamgee
+Gandalf
+Aragorn
+Legolas
+Gimli
+Gollum
+Sauron
+Saruman
+Galadriel
+Arwen
+Boromir
+Éowyn
+Aslan
+Lucy Pevensie
+Harry Potter
+Hermione Granger
+Ron Weasley
+Ginny Weasley
+Albus Dumbledore
+Severus Snape
+Lord Voldemort
+Draco Malfoy
+Rubeus Hagrid
+Sirius Black
+Neville Longbottom
+Luna Lovegood
+Katniss Everdeen
+Bella Swan
+Edward Cullen
+Percy Jackson
+Artemis Fowl
+Jon Snow
+Daenerys Targaryen
+Tyrion Lannister
+Cersei Lannister
+Arya Stark
+Sansa Stark
+Paul Atreides
+Ender Wiggin
+Arthur Dent
+Zaphod Beeblebrox
+Rincewind
+Conan the Barbarian
+Superman
+Clark Kent
+Lois Lane
+Lex Luthor
+Batman
+Bruce Wayne
+Harley Quinn
+Selina Kyle
+Wonder Woman
+Diana Prince
+Aquaman
+Spider-Man
+Peter Parker
+Mary Jane Watson
+Iron Man
+Tony Stark
+Captain America
+Steve Rogers
+Bruce Banner
+Natasha Romanoff
+Wolverine
+Charles Xavier
+Magneto
+Jean Grey
+Deadpool
+Thanos
+T'Challa
+Stephen Strange
+Groot
+Tintin
+Asterix
+Obelix
+Charlie Brown
+Snoopy
+Popeye
+Betty Boop
+Archie Andrews
+Flash Gordon
+Luke Skywalker
+Darth Vader
+Anakin Skywalker
+Leia Organa
+Han Solo
+Obi-Wan Kenobi
+Yoda
+Chewbacca
+R2-D2
+C-3PO
+Boba Fett
+Palpatine
+James T. Kirk
+Spock
+Jean-Luc Picard
+HAL 9000
+Indiana Jones
+Marty McFly
+Ellen Ripley
+Sarah Connor
+John McClane
+Rocky Balboa
+Forrest Gump
+Vito Corleone
+Michael Corleone
+Norman Bates
+Travis Bickle
+Ferris Bueller
+Neo
+Jack Sparrow
+Ethan Hunt
+Jack Dawson
+Freddy Krueger
+Jason Voorhees
+Tony Montana
+Austin Powers
+Mr. Bean
+King Kong
+Optimus Prime
+Mickey Mouse
+Donald Duck
+Goofy
+Bugs Bunny
+Daffy Duck
+Scooby-Doo
+Fred Flintstone
+Simba
+Mufasa
+Jiminy Cricket
+Dumbo
+Bambi
+Maleficent
+Cruella de Vil
+Buzz Lightyear
+Lightning McQueen
+WALL-E
+Shrek
+Kermit the Frog
+Miss Piggy
+Big Bird
+Homer Simpson
+Marge Simpson
+Bart Simpson
+Lisa Simpson
+Eric Cartman
+Peter Griffin
+Rick Sanchez
+BoJack Horseman
+SpongeBob SquarePants
+Wednesday Addams
+Walter White
+Jesse Pinkman
+Saul Goodman
+Tony Soprano
+Don Draper
+Dexter Morgan
+Buffy Summers
+Fox Mulder
+Dana Scully
+Jack Bauer
+Gregory House
+Rick Grimes
+Carrie Bradshaw
+Frasier Crane
+George Costanza
+Sheldon Cooper
+Ted Lasso
+Bowser
+Princess Peach
+Princess Zelda
+Ganondorf
+Donkey Kong
+Kirby
+Yoshi
+Pac-Man
+Mega Man
+Sonic the Hedgehog
+Crash Bandicoot
+Pikachu
+Ash Ketchum
+Lara Croft
+Master Chief
+Solid Snake
+Samus Aran
+Cloud Strife
+Sephiroth
+Geralt of Rivia
+Gordon Freeman
+Nathan Drake
+Ezio Auditore
+Chun-Li
+Goku
+Naruto Uzumaki
+Monkey D. Luffy
+Light Yagami
+Sailor Moon
+Totoro

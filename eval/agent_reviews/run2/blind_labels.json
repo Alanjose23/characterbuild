@@ -1,0 +1,69 @@
+{
+ "_note": "Agent blind labels, made from blindN.txt only, before reading planN.txt. 'leak' = label rests on an archetype/reaction word printed in the text. 'alt' = plausible second reading. Encounter reaction 'none' = hero's reaction not shown.",
+ "1": {
+  "archetypes": {
+   "Peshith": {"a": "hero", "leak": true},
+   "Shave": {"a": "maiden", "leak": true, "alt": "anima"},
+   "Saba": {"a": "wise_old_man", "note": "advice/quiet wisdom in beats 2,5; sheet itself is generic"},
+   "Bonishon": {"a": "trickster", "note": "sheet only (teasing, sarcastic); appears in no beat"},
+   "Razogir": {"a": "anima", "leak": true, "leak_free": "none (impulsive; maybe trickster)", "note": "beat 3 says 'the Anima's chaotic energy' about a male character"},
+   "Braimuruth Krashove": {"a": "trickster", "leak": true}
+  },
+  "encounters": [
+   {"beat": 2, "figure": "Saba", "r": "accepts", "weak": true},
+   {"beat": 3, "figure": "Razogir", "r": "identifies", "leak": true},
+   {"beat": 4, "figure": "Shave", "r": "none"},
+   {"beat": 5, "figure": "Saba", "r": "accepts", "leak": true},
+   {"beat": 6, "figure": "Shave", "r": "none", "note": "verbatim copy of beat 4"},
+   {"beat": 7, "figure": "Braimuruth Krashove", "r": "none", "alt": "resists"},
+   {"beat": 8, "figure": "Braimuruth Krashove", "r": "integrates", "leak": true},
+   {"beat": 9, "figure": "Shave", "r": "confronts", "weak": true, "alt": "accepts"},
+   {"beat": 10, "figure": "Shave", "r": "integrates", "leak": true},
+   {"beat": 11, "figure": "Braimuruth Krashove", "r": "none", "alt": "accepts"}
+  ]
+ },
+ "2": {
+  "archetypes": {
+   "Trukrelin": {"a": "hero"},
+   "Votul": {"a": "great_mother", "alt": "anima / wise_old_man", "note": "unwavering support, follows him; 'knowledge of magic' beat 9"},
+   "Bribrome": {"a": "maiden", "leak": true, "alt": "shadow", "note": "'a young maiden' beat 6; 'fears she might be a rival' beat 7"}
+  },
+  "encounters": [
+   {"beat": 3, "figure": "Votul", "r": "denies", "alt": "resists"},
+   {"beat": 4, "figure": "Votul", "r": "resists", "weak": true},
+   {"beat": 5, "figure": "Votul", "r": "accepts", "weak": true},
+   {"beat": 6, "figure": "Bribrome", "r": "projects", "weak": true, "note": "'feels jealousy' named not shown"},
+   {"beat": 7, "figure": "Bribrome", "r": "confronts", "leak": true, "alt": "projects"},
+   {"beat": 8, "figure": "Votul", "r": "accepts", "weak": true},
+   {"beat": 9, "figure": "Votul", "r": "accepts"},
+   {"beat": 11, "figure": "Votul", "r": "accepts", "weak": true},
+   {"beat": 12, "figure": "Votul", "r": "integrates", "weak": true, "alt": "accepts"},
+   {"beat": 13, "figure": "(his shadow, unnamed)", "r": "confronts", "note": "intent only"},
+   {"beat": 14, "figure": "(his shadow, unnamed)", "r": "flees"},
+   {"beat": 16, "figure": "Votul", "r": "resists", "alt": "flees"},
+   {"beat": 17, "figure": "Votul", "r": "accepts"},
+   {"beat": 18, "figure": "Votul", "r": "none"},
+   {"beat": 19, "figure": "(his shadow, unnamed)", "r": "denies", "leak": true},
+   {"beat": 20, "figure": "Votul", "r": "integrates", "weak": true, "alt": "accepts"}
+  ]
+ },
+ "3": {
+  "archetypes": {
+   "Filubrir Thousishe": {"a": "hero"},
+   "Zopepoun Bobeka": {"a": "maiden", "leak": true, "note": "'the kind-hearted Maiden' beat 2; content also fits"},
+   "Brino Krazarin": {"a": "wise_old_man", "alt": "none (helper)", "note": "advises, reveals forest secret"},
+   "Ruler": {"a": "shadow", "alt": "animus", "note": "dark sinister force, stern leader; name is a title"},
+   "Krilou": {"a": "child", "note": "'the village's lost child'"}
+  },
+  "encounters": [
+   {"beat": 2, "figure": "Zopepoun Bobeka", "r": "none"},
+   {"beat": 3, "figure": "Brino Krazarin", "r": "none"},
+   {"beat": 5, "figure": "Brino Krazarin", "r": "accepts"},
+   {"beat": 6, "figure": "Zopepoun Bobeka", "r": "none"},
+   {"beat": 7, "figure": "Zopepoun Bobeka", "r": "none"},
+   {"beat": 8, "figure": "Brino Krazarin", "r": "none", "alt": "accepts"},
+   {"beat": 10, "figure": "Ruler", "r": "none", "note": "Ruler confronts the hero, not the reverse"},
+   {"beat": 12, "figure": "Krilou", "r": "none", "alt": "accepts"}
+  ]
+ }
+}

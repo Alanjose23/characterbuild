@@ -1,0 +1,15 @@
+{
+ "_note": "Agent labels for run 4, made after seeing the specs (not blind). Leaked labels in the text were read as written, as the reader would. Agent judgment, not the author's hand labels.",
+ "0": {"characters": {"Peshith":"hero","Thunu Babaidras":"wise_old_man","Bonishon":"anima","Thube":"maiden","Soubren Rushovu":"shadow","Zailadroul":"child"},
+  "encounters": [[1,"Thunu Babaidras","none"],[2,"Thube","none"],[3,"Zailadroul","none"],[4,"Thube","projects"],[5,"Zailadroul","projects"],[6,"Zailadroul","identifies"],
+   [7,"Soubren Rushovu","none"],[8,"Bonishon","accepts"],[9,"Bonishon","integrates"],[10,"Zailadroul","integrates"],[11,"Soubren Rushovu","none"],[12,"Bonishon","accepts"],
+   [13,"Zailadroul","integrates"],[14,"Bonishon","integrates"],[15,"Soubren Rushovu","integrates"],[16,"Bonishon","integrates"],[17,"Zailadroul","integrates"],[18,"Zailadroul","integrates"],
+   [19,"Zailadroul","integrates"],[20,"Bonishon","integrates"]]},
+ "1": {"characters": {"Modros":"hero","Brome Tudrobreth":"hero","Bodrutrath Nailo":"child","Febi Nugular":"maiden","Polair":"great_mother","Sishebus Zopepoun":"trickster","Beka":"maiden"},
+  "encounters": [[3,"Beka","projects"],[4,"Beka","confronts"],[5,"Febi Nugular","projects"],[7,"Bodrutrath Nailo","resists"],[8,"Bodrutrath Nailo","resists"],[9,"Bodrutrath Nailo","resists"],
+   [10,"Brome Tudrobreth","confronts"],[11,"Brome Tudrobreth","none"],[12,"Brome Tudrobreth","confronts"],[13,"Brome Tudrobreth","accepts"],[14,"Febi Nugular","integrates"],[15,"Febi Nugular","none"],
+   [16,"Brome Tudrobreth","accepts"],[17,"Brome Tudrobreth","accepts"],[18,"Brome Tudrobreth","accepts"],[19,"Polair","confronts"],[20,"Polair","confronts"]]},
+ "2": {"characters": {"Lekruka Krilou":"hero","Gaivubri":"wise_old_man","Bimakril Mugedrath":"trickster","Deki":"hero","Subrutal":"great_mother","Troushi Defekil":"hero"},
+  "encounters": [[1,"Gaivubri","flees"],[2,"Gaivubri","flees"],[3,"Deki","flees"],[4,"Subrutal","none"],[5,"Troushi Defekil","resists"],[6,"Troushi Defekil","identifies"],
+   [7,"Troushi Defekil","identifies"],[8,"Troushi Defekil","identifies"],[9,"Gaivubri","confronts"],[10,"Gaivubri","none"],[11,"Bimakril Mugedrath","confronts"],[12,"Bimakril Mugedrath","confronts"]]}
+}

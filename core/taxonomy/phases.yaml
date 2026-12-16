@@ -1,0 +1,10 @@
+# Joseph Campbell, The Hero with a Thousand Faces (1949): the three phases of the monomyth.
+- id: departure
+  label: Departure
+  summary: The hero is called away from the ordinary world and crosses the threshold.
+- id: initiation
+  label: Initiation
+  summary: The hero faces trials, meets helpers and enemies, and wins or loses something vital.
+- id: return
+  label: Return
+  summary: The hero comes back with what they gained and must live with it.

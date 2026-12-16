@@ -1,0 +1,73 @@
+# Famous, archetype-heavy works whose plots are well known: exact English Wikipedia article titles.
+# scripts/fetch_reference_summaries.py fetches each one's Plot section into reference_summaries.json,
+# which the originality check compares outlines against. Lines starting with # are comments.
+Star Wars (film)
+The Empire Strikes Back
+Return of the Jedi
+The Lord of the Rings
+The Fellowship of the Ring
+The Hobbit
+Harry Potter and the Philosopher's Stone
+The Lion King
+The Wizard of Oz (1939 film)
+The Wonderful Wizard of Oz
+Cinderella (1950 film)
+Snow White and the Seven Dwarfs (1937 film)
+Sleeping Beauty (1959 film)
+Beauty and the Beast (1991 film)
+The Little Mermaid (1989 film)
+Aladdin (1992 Disney film)
+Mulan (1998 film)
+Frozen (2013 film)
+Moana (2016 film)
+Shrek
+Toy Story
+Finding Nemo
+Kung Fu Panda (film)
+Spirited Away
+Princess Mononoke
+The Matrix
+Raiders of the Lost Ark
+Back to the Future
+The Terminator
+Jaws (film)
+E.T. the Extra-Terrestrial
+Jurassic Park (film)
+Titanic (1997 film)
+Avatar (2009 film)
+The Dark Knight
+Gladiator (2000 film)
+Rocky
+The Karate Kid
+The Godfather
+The Shawshank Redemption
+It's a Wonderful Life
+Groundhog Day (film)
+The Princess Bride (film)
+Labyrinth (1986 film)
+Peter Pan (1953 film)
+Moby-Dick
+Frankenstein
+Dracula
+Jane Eyre
+Pride and Prejudice
+Wuthering Heights
+A Christmas Carol
+Great Expectations
+Treasure Island
+The Count of Monte Cristo
+Les Misérables
+Don Quixote
+Adventures of Huckleberry Finn
+To Kill a Mockingbird
+The Great Gatsby
+Nineteen Eighty-Four
+Dune (novel)
+The Hunger Games (novel)
+A Wizard of Earthsea
+The Lion, the Witch and the Wardrobe
+Alice's Adventures in Wonderland
+The Adventures of Pinocchio
+The Jungle Book (1967 film)
+Charlie and the Chocolate Factory
+Ender's Game

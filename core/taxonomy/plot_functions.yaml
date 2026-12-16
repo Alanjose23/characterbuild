@@ -1,0 +1,22 @@
+# STAND-IN. Vladimir Propp's seven "spheres of action" (Morphology of the Folktale, 1928).
+- id: hero
+  label: Hero
+  summary: Goes on the quest and reacts to the donor.
+- id: villain
+  label: Villain
+  summary: Causes harm and fights the hero.
+- id: donor
+  label: Donor
+  summary: Tests the hero and gives a magical gift or help.
+- id: helper
+  label: Helper
+  summary: Helps the hero move, solve tasks, or escape.
+- id: sought_for_person
+  label: Sought-for person
+  summary: The one the hero seeks; often sets a task or recognizes the true hero.
+- id: dispatcher
+  label: Dispatcher
+  summary: Sends the hero off on the quest.
+- id: false_hero
+  label: False hero
+  summary: Claims the hero's deeds or reward unfairly.

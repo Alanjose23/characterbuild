@@ -1,0 +1,22 @@
+[project]
+name = "mythic-lens"
+version = "0.1.0"
+description = "Mythic Lens monorepo: shared core (stand-in) + Archetype Forge"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic==2.21.0",
+    "fastapi==0.168.1",
+    "pydantic==2.14.4",
+    "pyyaml==6.0.5",
+    "uvicorn==0.57.0",
+]
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "httpx==0.29.0"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

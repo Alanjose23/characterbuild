@@ -1,6 +1,7 @@
 # Progress
 
-Last updated 2026-12-15, after the first build (one autonomous session; see DECISIONS D-004).
+Last updated 2026-12-15, after the first build (one autonomous session; see DECISIONS D-004). Everything is on
+`main` and CI passes.
 
 ## Where things stand
 The software for every phase is built and tested **offline**. What's left needs things the build machine
@@ -9,6 +10,47 @@ Azure account.
 
 Verified on 2026-12-15: 82 backend tests and 15 frontend tests pass, the frontend builds, and the Docker image
 builds and serves `/forge` (fake mode). An independent review found 10 defects; all are fixed (DECISIONS D-018).
+
+## What's left for you, in order
+Nothing below can be done without you: it needs a Claude credential, people, your decisions or your Azure account.
+
+**1. Run it with Claude**
+- [ ] `ant auth login` (or set `ANTHROPIC_API_KEY`), start the app (README), and make one real outline in the UI.
+- [ ] Read the first real outputs and check the prompts: `forge/pipeline.py` (`forge-6`, history in D-019 to
+  D-026) and `core/analyzer`. Bump `PROMPT_VERSION` whenever a prompt changes.
+- [ ] CHECKPOINT 1: three outlines from different specs.
+- [ ] CHECKPOINT 2: `uv run python -m eval.run fidelity --provider anthropic --n 10 --seed 1`.
+- [ ] Every section 6 run: `scripts/run_claude_evals.sh` (fidelity 50, bias 20, diversity 10, A/B kit 20,
+  hand-label kit 20, then the table). It asks before it starts and stops at about $33 in total.
+
+**2. The human parts** (the kits come from step 1; how-to in `eval/README.md`)
+- [ ] Hand-label 20 outlines: fill `eval/hand/labels.csv` without opening `analyzer.json`, then
+  `eval.run hand-score`. An agent's reading isn't a substitute.
+- [ ] Three judges (you and two friends) fill `eval/ab/scores.csv`, then `eval.run ab-score`.
+- [ ] Review every originality flag in `eval/results/*.originality-review.csv`.
+- [ ] Review the AI-written calibration set `forge/data/calibration/near_copies.jsonl`, then re-run
+  `scripts/calibrate_originality.py --reviewed-by-human --provenance "<who, when>"` (D-020).
+- [ ] Review the library filters `RELIGIOUS_WORDS` and `STEREOTYPE_WORDS` in `scripts/build_library.py` (D-025),
+  and rebuild the library if you change them.
+- [ ] Watch `docs/checkpoints/checkpoint0-cast-board.webm` and sign off CHECKPOINT 0.
+
+**3. Decisions only you can make** (entries marked ASK in DECISIONS.md)
+- [ ] D-001: the stand-in `core/`. When the real Story Lens core exists, swap it in (`core/README.md`), delete
+  `core/` and re-run the evals.
+- [ ] D-006: keep TF-IDF, or pick an embedding model (a paid API, or about 1 GB of local model in the image). If you
+  switch, replace `vectorize` and recalibrate.
+- [ ] D-013: accept that browsers may save `sessionStorage` to disk to restore a session, or switch to memory only.
+- [ ] D-023: score each outline 2–3 times and keep the mean (2–3× the cost of each check), or keep one read.
+
+**4. Ship**
+- [ ] Deploy under `/forge` on Azure Container Apps with `infra/deploy-azure.sh` (never run; needs your Azure
+  account and the API key stored as a secret).
+- [ ] CHECKPOINT 3: the live link, plus `uv run python -m eval.run table` from the real runs.
+- [ ] Finish `WRITEUP.md` with the real results.
+
+Optional: re-running the open-model tests needs the Ollama setup in `eval/README.md` again (the container, image
+and models were removed on 2026-12-15). The demo videos are about 5 MB each; an ffmpeg with a vp8 decoder can
+shrink them (`FFMPEG=... node forge/web/scripts/record-demo.mjs`).
 
 ## Phase 0: package, taxonomy, fake provider, cast board ✅
 - [x] `forge/` package next to a stand-in `core/` (D-001, D-002)
@@ -52,17 +94,6 @@ builds and serves `/forge` (fake mode). An independent review found 10 defects; 
 - [~] Deployed under `/forge` with cost caps (caps built; not deployed); the server stores nothing a writer types ✅
 - [~] README ✅, DECISIONS ✅, write-up (draft; needs results)
 
-## Next steps, in order
-1. `ant auth login` (or set `ANTHROPIC_API_KEY`), then smoke-test one real outline in the UI.
-2. Read the first real outputs. Check the prompts in `forge/pipeline.py` (version `forge-6`, history in D-019 to D-024) and the analyzer
-   prompt in `core/analyzer`. Bump `PROMPT_VERSION` whenever a prompt changes.
-3. Run `eval.run fidelity --n 10` (CHECKPOINT 2), then `--n 50`, `bias`, `diversity`, `ab-kit`, `hand-kit`.
-   See `eval/README.md`.
-4. Do the human parts: A/B judging with two friends, 20 hand labels, the flag review, and calibration data.
-5. Decide the ASK items in DECISIONS (stand-in core D-001, embeddings D-006).
-6. When the Story Lens core exists, swap it in (`core/README.md`), then re-run the evals.
-7. Deploy, then run `eval.run table` and finish `WRITEUP.md`.
-
 ## Later (not v1)
 Prose drafting for a single beat with a hard length cap; Message Batches for eval runs.
 
@@ -73,12 +104,10 @@ Prose drafting for a single beat with a hard length cap; Message Batches for eva
 - [x] An agent judged the real outlines (blind labels, then a comparison with the plan), with findings in D-021.
 - [x] An agent evaluated the UI in a browser and fixed what it found: axe shows 0 issues in 7 states; a keyboard-only
   run works; mouse drop and phone layout fixed; a second-opinion reader selector added; demo videos in `docs/checkpoints/`.
-- [ ] **Needs you:** the Claude runs (`--provider anthropic`) for every section 6 number. See `eval/README.md`.
-- [ ] **Needs you:** hand-label 20 outlines (`eval.run hand-kit`). The agent's blind reading isn't a substitute.
 - [x] Label leaks traced to the cast JSON and removed (D-022): run 5 had 0 leaks, against 3.67 per outline in run 4
   on the same specs.
 - [x] A second agent judge found pasted plan wording ("echo"), now refused and flagged (D-023). Eval rows save the
   reader's raw answers.
-- [ ] **Your call:** score each outline 2–3 times and keep the mean (costs 2–3× per check). See D-023.
 - [x] Run 7 (forge-6) and the first real bias and diversity runs (open models, n=2 each): the harness works end to
   end. Run 7 found labels leaking through titles and sheets, so the reader's text now hides label words (D-026).
+- The Claude runs, the hand labels and the D-023 call moved to *What's left for you* above.
